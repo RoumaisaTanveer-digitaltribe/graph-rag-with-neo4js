@@ -81,6 +81,9 @@ don't need to know the specific type up front.
 `WORKS_ON`, `USES`, `BELONGS_TO`, `RESPONSIBLE_FOR`, `MANAGES`,
 `COLLABORATES_WITH`, `PART_OF`.
 
+<img width="687" height="429" alt="image" src="https://github.com/user-attachments/assets/ed14b57a-bc47-4f0d-a317-3e816c402901" />
+
+
 See `data/sample_inputs/knowledge_data.json` for the full list.
 
 ## Setup
