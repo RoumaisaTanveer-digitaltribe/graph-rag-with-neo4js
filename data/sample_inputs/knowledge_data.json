@@ -1,0 +1,55 @@
+{
+  "entities": [
+    {"id": "ali",    "type": "Person",     "name": "Ali",    "props": {"role": "AI Engineer"}},
+    {"id": "sara",   "type": "Person",     "name": "Sara",   "props": {"role": "Team Lead"}},
+    {"id": "ahmed",  "type": "Person",     "name": "Ahmed",  "props": {"role": "Backend Engineer"}},
+    {"id": "fatima", "type": "Person",     "name": "Fatima", "props": {"role": "Backend Engineer"}},
+    {"id": "bilal",  "type": "Person",     "name": "Bilal",  "props": {"role": "Frontend Engineer"}},
+
+    {"id": "rag_chatbot",   "type": "Project", "name": "RAG Chatbot",         "props": {"status": "active"}},
+    {"id": "mashwara",      "type": "Project", "name": "Mashwara Assistant",  "props": {"status": "active"}},
+    {"id": "analytics_dash","type": "Project", "name": "Analytics Dashboard", "props": {"status": "active"}},
+
+    {"id": "langchain", "type": "Tool", "name": "LangChain", "props": {"category": "AI framework"}},
+    {"id": "neo4j",     "type": "Tool", "name": "Neo4j",     "props": {"category": "graph database"}},
+    {"id": "fastapi",   "type": "Tool", "name": "FastAPI",   "props": {"category": "backend framework"}},
+    {"id": "react",     "type": "Tool", "name": "React",     "props": {"category": "frontend framework"}},
+
+    {"id": "ai_eng_dept", "type": "Department", "name": "AI Engineering", "props": {}},
+    {"id": "backend_dept","type": "Department", "name": "Backend",        "props": {}},
+    {"id": "frontend_dept","type": "Department","name": "Frontend",       "props": {}},
+
+    {"id": "api_docs",    "type": "Deliverable", "name": "API Documentation", "props": {"due": "2026-08-01"}},
+    {"id": "test_report", "type": "Deliverable", "name": "Test Report",       "props": {"due": "2026-08-15"}}
+  ],
+  "relationships": [
+    {"source": "ali",    "type": "WORKS_ON", "target": "rag_chatbot"},
+    {"source": "sara",   "type": "WORKS_ON", "target": "rag_chatbot"},
+    {"source": "ahmed",  "type": "WORKS_ON", "target": "mashwara"},
+    {"source": "fatima", "type": "WORKS_ON", "target": "mashwara"},
+    {"source": "bilal",  "type": "WORKS_ON", "target": "analytics_dash"},
+    {"source": "ali",    "type": "WORKS_ON", "target": "analytics_dash"},
+
+    {"source": "rag_chatbot",    "type": "USES", "target": "langchain"},
+    {"source": "rag_chatbot",    "type": "USES", "target": "neo4j"},
+    {"source": "mashwara",       "type": "USES", "target": "fastapi"},
+    {"source": "mashwara",       "type": "USES", "target": "neo4j"},
+    {"source": "analytics_dash", "type": "USES", "target": "react"},
+    {"source": "analytics_dash", "type": "USES", "target": "fastapi"},
+
+    {"source": "ali",    "type": "BELONGS_TO", "target": "ai_eng_dept"},
+    {"source": "sara",   "type": "BELONGS_TO", "target": "ai_eng_dept"},
+    {"source": "ahmed",  "type": "BELONGS_TO", "target": "backend_dept"},
+    {"source": "fatima", "type": "BELONGS_TO", "target": "backend_dept"},
+    {"source": "bilal",  "type": "BELONGS_TO", "target": "frontend_dept"},
+
+    {"source": "ali",   "type": "RESPONSIBLE_FOR", "target": "api_docs"},
+    {"source": "bilal", "type": "RESPONSIBLE_FOR", "target": "test_report"},
+
+    {"source": "sara",  "type": "MANAGES", "target": "ali"},
+    {"source": "ahmed", "type": "COLLABORATES_WITH", "target": "fatima"},
+
+    {"source": "api_docs",    "type": "PART_OF", "target": "rag_chatbot"},
+    {"source": "test_report", "type": "PART_OF", "target": "analytics_dash"}
+  ]
+}

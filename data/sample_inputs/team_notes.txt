@@ -1,0 +1,13 @@
+Ali works on the RAG Chatbot project. The RAG Chatbot uses LangChain and Neo4j.
+Sara works on the RAG Chatbot project. Sara manages Ali.
+Ahmed works on the Mashwara Assistant project. Fatima works on the Mashwara Assistant project.
+Mashwara Assistant uses FastAPI and Neo4j.
+Bilal works on the Analytics Dashboard project. Ali also works on the Analytics Dashboard project.
+Analytics Dashboard uses React and FastAPI.
+Ali belongs to the AI Engineering department. Sara belongs to the AI Engineering department.
+Ahmed belongs to the Backend department. Fatima belongs to the Backend department.
+Bilal belongs to the Frontend department.
+Ali is responsible for API Documentation. Bilal is responsible for Test Report.
+Ahmed collaborates with Fatima.
+API Documentation is part of the RAG Chatbot project.
+Test Report is part of the Analytics Dashboard project.
